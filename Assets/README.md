@@ -10,7 +10,7 @@ AI Log and My Decisions (Week 10)
 5. Facing and level finish: ChatGPT helped me make enemies face their movement or attack direction and set up the end of Level 1 and Level 2. I applied and tested these changes in Unity.
 What AI Got Wrong and What I Changed
 Some suggestions used different names for similar scripts and confused the project structure. I decided to keep my original script names (GoblinPatrol, GhostEnemy, OrcEnemy, and PlayerHealth) and avoid duplicate scripts. I also tested attack distances and sprite assignments in the Inspector instead of relying only on suggested code.
-Phone Playtest and Tuning — Complete After Testing
+Phone Playtest and Tuning - Complete After Testing
 
 AI Use Declaration
 I used ChatGPT for code suggestions, debugging, sprite preparation, and explanations. I manually made the changes and tested the game in Unity. I did not use an automated coding agent to edit the Unity project.
@@ -36,3 +36,12 @@ Settings.cs - Music and SFX volume controls.
 PauseAudio.cs - mixer snapshots.
 SaveSystem.cs - persistent JSON settings.
 LevelLoader.cs - loads level data, enemies, and environments.
+
+Assignment 13  Juice Pass
+
+I used ChatGPT to help plan particle effects for coin collection, jumping, damage, death, and winning.
+I also added camera shake and a short hit stop to make damage more noticeable and  tested these effects together with the existing pause system.
+I compare the game with visual effects enabled and disabled. This allows me to demonstrate the same gameplay event before and after the Juice Pass.
+Bloom: threshold 6, intensity 2
+Color adjustment: Contrast 20, color white, saturation 10
+Vignette: color black, intensity 0.3 smoothness 0.6

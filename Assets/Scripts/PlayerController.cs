@@ -133,7 +133,7 @@ public class PlayerController : MonoBehaviour
             );
 
             GameSfxManager.Instance?.PlayJump();
-
+            JuiceVfxManager.Instance?.PlayJump(groundCheck.position);
         }
     }
 

@@ -43,6 +43,8 @@ public class CoinCollectible : MonoBehaviour
 
         GameSounds.Instance?.PlayCoin();
 
+        JuiceVfxManager.Instance?.PlayCoin(transform.position);
+
         Destroy(gameObject);
     }
 }

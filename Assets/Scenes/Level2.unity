@@ -4726,6 +4726,9 @@ MonoBehaviour:
   emptyHeart: {fileID: 0}
   playerSprite: {fileID: 717082100}
   gameOverPanel: {fileID: 870730641}
+  hitFlash: {fileID: 0}
+  cameraShake: {fileID: 0}
+  hitStop: {fileID: 0}
 --- !u!1 &1879553459
 GameObject:
   m_ObjectHideFlags: 0
@@ -5503,79 +5506,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2106945434}
   m_CullTransparentMesh: 1
---- !u!1001 &4313658791117759939
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 427748404892277501, guid: fe23d214875e6024eb469ab982e5cf4d, type: 3}
-      propertyPath: coinText
-      value: 
-      objectReference: {fileID: 1893322396}
-    - target: {fileID: 427748404892277501, guid: fe23d214875e6024eb469ab982e5cf4d, type: 3}
-      propertyPath: 'hearts.Array.data[0]'
-      value: 
-      objectReference: {fileID: 1879553459}
-    - target: {fileID: 427748404892277501, guid: fe23d214875e6024eb469ab982e5cf4d, type: 3}
-      propertyPath: 'hearts.Array.data[1]'
-      value: 
-      objectReference: {fileID: 515555959}
-    - target: {fileID: 427748404892277501, guid: fe23d214875e6024eb469ab982e5cf4d, type: 3}
-      propertyPath: 'hearts.Array.data[2]'
-      value: 
-      objectReference: {fileID: 1381794746}
-    - target: {fileID: 2500188402456046746, guid: fe23d214875e6024eb469ab982e5cf4d, type: 3}
-      propertyPath: m_Name
-      value: Environment_02
-      objectReference: {fileID: 0}
-    - target: {fileID: 3274206013143455701, guid: fe23d214875e6024eb469ab982e5cf4d, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3274206013143455701, guid: fe23d214875e6024eb469ab982e5cf4d, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3274206013143455701, guid: fe23d214875e6024eb469ab982e5cf4d, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3274206013143455701, guid: fe23d214875e6024eb469ab982e5cf4d, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 3274206013143455701, guid: fe23d214875e6024eb469ab982e5cf4d, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3274206013143455701, guid: fe23d214875e6024eb469ab982e5cf4d, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3274206013143455701, guid: fe23d214875e6024eb469ab982e5cf4d, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3274206013143455701, guid: fe23d214875e6024eb469ab982e5cf4d, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3274206013143455701, guid: fe23d214875e6024eb469ab982e5cf4d, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3274206013143455701, guid: fe23d214875e6024eb469ab982e5cf4d, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: fe23d214875e6024eb469ab982e5cf4d, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -5589,7 +5519,6 @@ SceneRoots:
   - {fileID: 1076144302}
   - {fileID: 790657741}
   - {fileID: 825908345}
-  - {fileID: 4313658791117759939}
   - {fileID: 1517585913}
   - {fileID: 354338028}
   - {fileID: 39637213}

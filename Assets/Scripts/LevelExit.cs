@@ -51,6 +51,10 @@ public class LevelExit : MonoBehaviour
 
         completed = true;
 
+        JuiceVfxManager.Instance?.PlayWin(
+     player.position + new Vector3(0f, 0.5f, 0f)
+ );
+
         GameSfxManager.Instance?.PlayWin();
 
 
@@ -75,9 +79,11 @@ public class LevelExit : MonoBehaviour
 
         if (nextButton != null)
             nextButton.SetActive(!lastLevel);
-
         if (completePanel != null)
+        {
+            completePanel.transform.SetAsLastSibling();
             completePanel.SetActive(true);
+        }
 
         Time.timeScale = 0f;
 

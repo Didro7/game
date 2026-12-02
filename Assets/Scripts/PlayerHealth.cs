@@ -20,11 +20,19 @@ private float flashInterval => stats.flashInterval;
     [SerializeField] private Sprite fullHeart;
     [SerializeField] private Sprite emptyHeart;
 
+
     [Header("Player Visual")]
     [SerializeField] private SpriteRenderer playerSprite;
 
     [Header("Game Over")]
     [SerializeField] private GameObject gameOverPanel;
+
+
+    [SerializeField] private HitFlash hitFlash;
+
+    [SerializeField] private CameraShake cameraShake;
+
+    [SerializeField] private HitStop hitStop;
 
     private int currentHealth;
     private float nextDamageTime;
@@ -84,14 +92,26 @@ private float flashInterval => stats.flashInterval;
 
         UpdateHearts();
 
+
+        if (currentHealth > 0)
+        {
+            cameraShake?.Shake();
+            hitStop?.Freeze(0.05f);
+        }
+
+
+
+        hitFlash?.Flash();
+
+        JuiceVfxManager.Instance?.PlayHit(
+            playerSprite.bounds.center
+        );
+
         if (currentHealth <= 0)
         {
             Die();
         }
-        else
-        {
-            StartCoroutine(FlashPlayer());
-        }
+        
     }
 
     private void UpdateHearts()
@@ -153,6 +173,9 @@ private float flashInterval => stats.flashInterval;
     {
         isDead = true;
 
+        JuiceVfxManager.Instance?.PlayDeath(transform.position);
+
+
         GameSfxManager.Instance?.PlayDeath();
         GameSfxManager.Instance?.PlayLose();
 
@@ -163,7 +186,10 @@ private float flashInterval => stats.flashInterval;
             playerSprite.color = Color.red;
 
         if (gameOverPanel != null)
+        {
+            gameOverPanel.transform.SetAsLastSibling();
             gameOverPanel.SetActive(true);
+        }
 
         Time.timeScale = 0f;
     }
